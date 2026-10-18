@@ -11,7 +11,9 @@ DECOLLECTIVE, ev dekorasyonu ürünlerinin satışının yapıldığı dinamik b
 * **Favori Listesi:** Ürünleri favorilere ekleme ve favorilerden çıkarma işlemleri.
 * **Sepet Yönetimi:** Sepete ürün ekleme, sepet içeriğini görüntüleme, adet güncelleme, sepetten ürün silme ve toplam tutarı anlık hesaplama.
 * **Ödeme Sayfası:** Adres ve kart bilgilerinin alındığı sipariş tamamlama ekranı.
-* **Yönetici Paneli (Admin):**
+
+
+ **Yönetici Paneli (Admin):**
 * **Ürün Ekleme:** Ürün adı, açıklaması, fiyatı, stok miktarı, kategorisi ve fotoğrafı ile yeni ürün kaydetme.
 * **Ürün Listeleme:** Mevcut tüm ürünlerin yönetici tarafından liste halinde incelenmesi.
 * **Arıza Yönetim CRUD İşlemleri:** Ürün ve süreç yönetimi ile ilgili tüm CRUD işlemleri gerçekleştirilir.
